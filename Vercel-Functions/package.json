@@ -1,0 +1,12 @@
+{
+  "name": "notifya-vercel-functions",
+  "version": "1.0.0",
+  "description": "Notifya reminder checking functions",
+  "main": "api/check-reminders.js",
+  "dependencies": {
+    "firebase-admin": "^11.11.0"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
